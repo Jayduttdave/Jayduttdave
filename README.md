@@ -1,20 +1,20 @@
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/github-banner-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/github-banner-light.svg" />
-    <img src="./assets/github-banner-dark.svg" alt="Jaydutt Dave — AI &amp; Data Science" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/profile-3d-hero-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/profile-3d-hero-light.svg" />
+    <img src="./assets/profile-3d-hero-dark.svg" alt="Jaydutt Dave — AI Engineer Command Center" width="100%" />
   </picture>
 
   <br /><br />
 
-  <strong>AI &amp; Data Science graduate building practical ML, NLP, Generative AI and automation systems.</strong>
+  <code>AI &amp; DATA SCIENCE</code> &nbsp;·&nbsp; <code>MACHINE LEARNING</code> &nbsp;·&nbsp; <code>NLP / TRANSFORMERS</code> &nbsp;·&nbsp; <code>GENERATIVE AI / RAG</code> &nbsp;·&nbsp; <code>AI AGENTS</code> &nbsp;·&nbsp; <code>COMPUTER VISION</code> &nbsp;·&nbsp; <code>BI / XAI</code>
   <br />
   <sub>Paris, France &nbsp;·&nbsp; <a href="https://novexa.build">novexa.build</a></sub>
 </div>
 
 ---
 
-## About Me
+## `00 // SYSTEM OVERVIEW`
 
 I am focused on turning data and AI research into practical, production-oriented systems across **Machine Learning**, **NLP**, **Generative AI**, **AI Agents**, **Explainable AI**, **Data Analytics**, and **workflow automation**.
 
@@ -22,146 +22,195 @@ My work combines **Python**, **SQL**, **Machine Learning**, **Transformers**, **
 
 ---
 
-## What I Build
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/hud-capabilities-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/hud-capabilities-light.svg" />
+    <img src="./assets/hud-capabilities-dark.svg" alt="System Modules — What I Build" width="100%" />
+  </picture>
+</div>
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>01 · Machine Learning</h3>
-      <p>Predictive models, time-series forecasting pipelines, and business-focused ML systems with leakage-safe validation and uncertainty quantification.</p>
-      <p><code>Scikit-learn</code> · <code>XGBoost</code> · <code>TensorFlow</code> · <code>Keras</code></p>
+      <p><code>SYS_01 // MACHINE LEARNING</code></p>
+      <p><strong>CORE:</strong> Predictive Modeling &amp; Time-Series Forecasting</p>
+      <p><strong>STACK:</strong> <code>Python</code> · <code>Scikit-learn</code> · <code>XGBoost</code> · <code>TensorFlow</code> · <code>Keras</code></p>
+      <p><strong>STATUS:</strong> <code>● ACTIVE</code></p>
     </td>
     <td width="50%" valign="top">
-      <h3>02 · NLP &amp; Transformers</h3>
-      <p>Text classification, semantic embeddings, and retrieval pipelines built on modern Transformer architectures and open-source language models.</p>
-      <p><code>Hugging Face</code> · <code>BERT</code> · <code>RoBERTa</code> · <code>Sentence Transformers</code></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>03 · Generative AI &amp; RAG</h3>
-      <p>Retrieval-Augmented Generation systems, vector search indexing, and local-first LLM applications for grounded document intelligence.</p>
-      <p><code>LLMs</code> · <code>RAG</code> · <code>LangChain</code> · <code>FAISS</code> · <code>Ollama</code></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>04 · AI Agents &amp; Automation</h3>
-      <p>Asynchronous AI agent pipelines and structured document-to-action workflows designed to automate repetitive operational decisions.</p>
-      <p><code>AI Agents</code> · <code>n8n</code> · <code>LangChain</code> · <code>Workflow Automation</code></p>
+      <p><code>SYS_02 // NLP &amp; TRANSFORMERS</code></p>
+      <p><strong>CORE:</strong> Text Classification &amp; Semantic Retrieval</p>
+      <p><strong>STACK:</strong> <code>Hugging Face</code> · <code>BERT</code> · <code>RoBERTa</code> · <code>Sentence Transformers</code></p>
+      <p><strong>STATUS:</strong> <code>● ACTIVE</code></p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>05 · Data Analytics &amp; BI</h3>
-      <p>End-to-end data pipelines, KPI modeling, network intelligence, and interactive decision-support dashboards for retention and capacity planning.</p>
-      <p><code>Python</code> · <code>SQL</code> · <code>Pandas</code> · <code>Power BI</code> · <code>Streamlit</code></p>
+      <p><code>SYS_03 // GENERATIVE AI / RAG</code></p>
+      <p><strong>CORE:</strong> Vector Search &amp; Document Intelligence</p>
+      <p><strong>STACK:</strong> <code>LLMs</code> · <code>RAG</code> · <code>LangChain</code> · <code>FAISS</code> · <code>Ollama</code></p>
+      <p><strong>STATUS:</strong> <code>● ACTIVE</code></p>
     </td>
     <td width="50%" valign="top">
-      <h3>06 · Computer Vision &amp; Explainable AI</h3>
-      <p>Object detection, image segmentation, visual-language analysis, and model interpretability using TreeSHAP diagnostics.</p>
-      <p><code>YOLOv8</code> · <code>OpenCV</code> · <code>SHAP</code> · <code>Docker</code></p>
+      <p><code>SYS_04 // AI AGENTS &amp; AUTOMATION</code></p>
+      <p><strong>CORE:</strong> Autonomous &amp; Asynchronous Workflows</p>
+      <p><strong>STACK:</strong> <code>AI Agents</code> · <code>n8n</code> · <code>LangChain</code> · <code>Workflow Automation</code></p>
+      <p><strong>STATUS:</strong> <code>● ACTIVE</code></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <p><code>SYS_05 // DATA ANALYTICS / BI</code></p>
+      <p><strong>CORE:</strong> KPI Modeling &amp; Decision Dashboards</p>
+      <p><strong>STACK:</strong> <code>Python</code> · <code>SQL</code> · <code>Pandas</code> · <code>Power BI</code> · <code>Streamlit</code></p>
+      <p><strong>STATUS:</strong> <code>● ACTIVE</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <p><code>SYS_06 // COMPUTER VISION / XAI</code></p>
+      <p><strong>CORE:</strong> Visual Inference &amp; Model Interpretability</p>
+      <p><strong>STACK:</strong> <code>YOLOv8</code> · <code>OpenCV</code> · <code>Image Segmentation</code> · <code>SHAP</code></p>
+      <p><strong>STATUS:</strong> <code>● ACTIVE</code></p>
     </td>
   </tr>
 </table>
 
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/ai-pipeline-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/ai-pipeline-light.svg" />
+    <img src="./assets/ai-pipeline-dark.svg" alt="End-to-End AI Intelligence Pipeline" width="100%" />
+  </picture>
+</div>
+
 ---
 
-## Featured Projects
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/hud-projects-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/hud-projects-light.svg" />
+    <img src="./assets/hud-projects-dark.svg" alt="Project Systems — Deployed Repositories" width="100%" />
+  </picture>
+</div>
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>01 · Customer Engagement &amp; Product Utilization Analytics</h3>
-      <p><sub><strong>Customer Analytics · Machine Learning · Explainable AI</strong></sub></p>
-      <p>Decision-support ML platform that diagnoses retail banking customer attrition, uncovers behavioral and product-utilization drivers via TreeSHAP explainability, and translates risk signals into targeted retention strategies.</p>
+      <p><code>PRJ_01</code> &nbsp;·&nbsp; <sub><code>CUSTOMER ANALYTICS / XAI</code></sub></p>
+      <h3>Customer Engagement &amp; Product Utilization Analytics</h3>
+      <p>Decision-support ML platform diagnosing retail banking customer attrition, surfacing behavioral and product-utilization drivers via TreeSHAP explainability for targeted retention strategy.</p>
       <p><code>Python</code> · <code>Scikit-learn</code> · <code>XGBoost</code> · <code>SHAP</code> · <code>Streamlit</code> · <code>Plotly</code></p>
-      <p><a href="https://github.com/Jayduttdave/customer-engagement-retention-analytics"><strong>→ Repository</strong></a></p>
+      <p><strong>STATUS:</strong> <code>● OPERATIONAL</code> &nbsp;|&nbsp; <a href="https://github.com/Jayduttdave/customer-engagement-retention-analytics"><strong>→ Inspect Repository</strong></a></p>
     </td>
     <td width="50%" valign="top">
-      <h3>02 · Predictive Forecasting of Care Load &amp; Placement Demand</h3>
-      <p><sub><strong>Time-Series Forecasting · Machine Learning · Operations</strong></sub></p>
-      <p>End-to-end ML and time-series forecasting pipeline analyzing historical daily care-demand volumes with leakage-safe lag/rolling features, chronological validation, prediction intervals, early-warning capacity detection, and scenario simulation.</p>
+      <p><code>PRJ_02</code> &nbsp;·&nbsp; <sub><code>TIME-SERIES FORECASTING / ML</code></sub></p>
+      <h3>Predictive Forecasting of Care Load &amp; Placement Demand</h3>
+      <p>End-to-end ML and time-series forecasting pipeline modeling daily care-demand volumes with leakage-safe lag/rolling features, chronological validation, prediction intervals, and early-warning capacity detection.</p>
       <p><code>Python</code> · <code>Pandas</code> · <code>Scikit-learn</code> · <code>Time-Series</code> · <code>Streamlit</code></p>
-      <p><a href="https://github.com/Jayduttdave/predictive-forecasting-care-load-placement-demand"><strong>→ Repository</strong></a></p>
+      <p><strong>STATUS:</strong> <code>● OPERATIONAL</code> &nbsp;|&nbsp; <a href="https://github.com/Jayduttdave/predictive-forecasting-care-load-placement-demand"><strong>→ Inspect Repository</strong></a></p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>03 · DocuMind AI</h3>
-      <p><sub><strong>Generative AI · Document Intelligence · RAG</strong></sub></p>
-      <p>Local-first Retrieval-Augmented Generation assistant for querying PDF, DOCX, and TXT files. Combines semantic chunking, SentenceTransformers embeddings, persistent FAISS vector indexing, source-grounded Ollama LLM answers, and Dockerized deployment.</p>
+      <p><code>PRJ_03</code> &nbsp;·&nbsp; <sub><code>GENERATIVE AI / DOCUMENT RAG</code></sub></p>
+      <h3>DocuMind AI</h3>
+      <p>Local-first Retrieval-Augmented Generation system for PDF, DOCX, and TXT intelligence using semantic chunking, SentenceTransformers embeddings, persistent FAISS vector indexing, Ollama LLMs, and Docker.</p>
       <p><code>Python</code> · <code>LangChain</code> · <code>FAISS</code> · <code>Ollama</code> · <code>Streamlit</code> · <code>Docker</code></p>
-      <p><a href="https://github.com/Jayduttdave/documind-ai"><strong>→ Repository</strong></a></p>
+      <p><strong>STATUS:</strong> <code>● OPERATIONAL</code> &nbsp;|&nbsp; <a href="https://github.com/Jayduttdave/documind-ai"><strong>→ Inspect Repository</strong></a></p>
     </td>
     <td width="50%" valign="top">
-      <h3>04 · RAG ML Conversational Chatbot</h3>
-      <p><sub><strong>NLP · Generative AI · Semantic Retrieval</strong></sub></p>
-      <p>Retrieval-Augmented Generation conversational assistant built to answer Machine Learning questions with grounded context retrieval using Hugging Face models, FAISS vector search, and an interactive Gradio interface.</p>
+      <p><code>PRJ_04</code> &nbsp;·&nbsp; <sub><code>NLP / SEMANTIC RETRIEVAL</code></sub></p>
+      <h3>RAG ML Conversational Chatbot</h3>
+      <p>Conversational Retrieval-Augmented Generation assistant engineered to answer Machine Learning questions with grounded context retrieval via Hugging Face models, FAISS vector search, and Gradio.</p>
       <p><code>Python</code> · <code>Hugging Face</code> · <code>FAISS</code> · <code>Gradio</code></p>
-      <p><a href="https://github.com/Jayduttdave/rag-ml-chatbot-huggingfac"><strong>→ Repository</strong></a></p>
+      <p><strong>STATUS:</strong> <code>● OPERATIONAL</code> &nbsp;|&nbsp; <a href="https://github.com/Jayduttdave/rag-ml-chatbot-huggingfac"><strong>→ Inspect Repository</strong></a></p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>05 · Life Admin AI</h3>
-      <p><sub><strong>AI Agents · Document Intelligence · Automation</strong></sub></p>
-      <p>Document-to-action intelligence system backed by an asynchronous n8n AI workflow engine. Processes complex documents—leases, medical bills, tax notices, and legal files—into plain-English summaries, deadlines, warnings, and prioritized action plans.</p>
+      <p><code>PRJ_05</code> &nbsp;·&nbsp; <sub><code>AI AGENTS / WORKFLOW AUTOMATION</code></sub></p>
+      <h3>Life Admin AI</h3>
+      <p>Document-to-action intelligence system powered by an asynchronous n8n AI workflow engine that transforms complex leases, medical bills, tax notices, and legal files into structured deadlines and action plans.</p>
       <p><code>n8n</code> · <code>AI Workflows</code> · <code>Document Extraction</code> · <code>TypeScript</code></p>
-      <p><a href="https://github.com/Jayduttdave/life-admin-ai"><strong>→ Repository</strong></a></p>
+      <p><strong>STATUS:</strong> <code>● OPERATIONAL</code> &nbsp;|&nbsp; <a href="https://github.com/Jayduttdave/life-admin-ai"><strong>→ Inspect Repository</strong></a></p>
     </td>
     <td width="50%" valign="top">
-      <h3>06 · UK Playlist Intelligence</h3>
-      <p><sub><strong>Data Analytics · Network Intelligence · BI</strong></sub></p>
-      <p>Production-style analytics pipeline and multi-page Streamlit platform examining Spotify UK Top 50 behavior across artist concentration, NetworkX collaboration communities, explicit content share, and duration-popularity KPIs.</p>
+      <p><code>PRJ_06</code> &nbsp;·&nbsp; <sub><code>DATA ANALYTICS / NETWORK BI</code></sub></p>
+      <h3>UK Playlist Intelligence</h3>
+      <p>Modular analytics pipeline and multi-page Streamlit BI platform analyzing Spotify UK Top 50 artist concentration, NetworkX collaboration graphs, content signals, and duration-popularity KPIs.</p>
       <p><code>Python</code> · <code>Pandas</code> · <code>Scikit-learn</code> · <code>NetworkX</code> · <code>Plotly</code> · <code>Streamlit</code></p>
-      <p><a href="https://github.com/Jayduttdave/UK-Playlist-Intelligence"><strong>→ Repository</strong></a></p>
+      <p><strong>STATUS:</strong> <code>● OPERATIONAL</code> &nbsp;|&nbsp; <a href="https://github.com/Jayduttdave/UK-Playlist-Intelligence"><strong>→ Inspect Repository</strong></a></p>
     </td>
   </tr>
 </table>
 
 ---
 
-## Tech Stack
+## `03 // TECH MATRIX`
 
-| Domain | Core Technologies |
+| Subsystem | Active Technologies |
 | :--- | :--- |
 | **AI / ML** | `Python` · `Scikit-learn` · `XGBoost` · `TensorFlow` · `Keras` · `SHAP` |
-| **NLP** | `Hugging Face Transformers` · `BERT` · `RoBERTa` · `Sentence Transformers` |
+| **NLP / Transformers** | `Hugging Face Transformers` · `BERT` · `RoBERTa` · `Sentence Transformers` |
 | **Generative AI** | `LLMs` · `RAG` · `LangChain` · `FAISS` · `Ollama` · `Llama` · `Google Flan-T5` |
 | **Data & BI** | `SQL` · `Pandas` · `NumPy` · `Matplotlib` · `Plotly` · `Power BI` |
 | **Computer Vision** | `YOLOv8` · `OpenCV` · `Image Segmentation` |
-| **Automation** | `AI Agents` · `n8n` · `Async Workflows` |
-| **Development** | `Git` · `GitHub` · `Docker` · `Streamlit` · `Gradio` · `Flask` |
-
-<!-- PHASE 4A: GitHub Stats (insert verified self-hosted Vercel URLs for Stats, Top Languages, and Streak once PAT_1 + Vercel deployment are verified) -->
-
-<!-- PHASE 4B: Contribution Snake (insert theme-aware <picture> block once .github/workflows/snake.yml runs on GitHub and output SVGs exist) -->
+| **Agents & Automation** | `AI Agents` · `n8n` · `Async Workflows` |
+| **Runtime & Deployment** | `Git` · `GitHub` · `Docker` · `Streamlit` · `Gradio` · `Flask` |
 
 ---
 
-## Building
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/hud-activity-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/hud-activity-light.svg" />
+    <img src="./assets/hud-activity-dark.svg" alt="Contribution Activity Matrix" width="100%" />
+  </picture>
 
-### NOVEXA
-**AI · Automation · Software**
+  <br /><br />
 
-> Exploring practical AI systems, automation workflows, and intelligent software products.
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Jayduttdave/Jayduttdave/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Jayduttdave/Jayduttdave/output/github-contribution-grid-snake.svg" />
+    <img src="https://raw.githubusercontent.com/Jayduttdave/Jayduttdave/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Activity Snake" width="100%" />
+  </picture>
+</div>
 
-**Link:** [https://novexa.build](https://novexa.build)
+<!-- PLANNED NEXT PHASE — GITHUB // SYSTEM TELEMETRY:
+     Once the self-hosted Vercel github-readme-stats (with PAT_1 and hide_rank=true) and streak-stats endpoints are deployed and verified,
+     integrate them here using theme colors: bg_color=090C12, title_color=A78BFA, icon_color=22D3EE, text_color=E2E8F0, border_color=1F293D. -->
 
 ---
 
-## Currently Building
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/hud-live-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/hud-live-light.svg" />
+    <img src="./assets/hud-live-dark.svg" alt="Live Systems and NOVEXA" width="100%" />
+  </picture>
+</div>
 
-```text
-→ ML & predictive analytics systems (supply-chain risk & operational forecasting)
-→ Production-oriented Generative AI & RAG applications
-→ Autonomous AI agent & n8n automation workflows
-→ Explainable NLP & Transformer classification pipelines
-→ Decision-focused Data Analytics & BI platforms
-```
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <p><code>LIVE SYSTEMS // CURRENTLY BUILDING</code></p>
+      <p>
+        <code>●</code> <strong>AI AGENTS</strong> — Autonomous tool-calling &amp; decision pipelines<br />
+        <code>●</code> <strong>AUTOMATION WORKFLOWS</strong> — Async n8n document &amp; ops engines<br />
+        <code>●</code> <strong>NLP / LLM SYSTEMS</strong> — Grounded RAG &amp; Transformer pipelines<br />
+        <code>●</code> <strong>DATA INTELLIGENCE</strong> — Predictive ML &amp; explainable analytics
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <p><code>NOVEXA // AI AUTOMATION SYSTEM</code></p>
+      <p>Secondary initiative focused on practical applied intelligence and operational systems.</p>
+      <p><code>AI Agents</code> · <code>Automation</code> · <code>Software</code> · <code>Business Systems</code></p>
+      <p><strong>ENDPOINT:</strong> <a href="https://novexa.build"><strong>https://novexa.build</strong></a></p>
+    </td>
+  </tr>
+</table>
 
 ---
-
-## Connect
 
 <div align="center">
   <a href="https://www.linkedin.com/in/jaydutt-dave">
